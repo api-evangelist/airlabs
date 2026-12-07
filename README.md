@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Aviation data REST API providing real-time flight status, schedules, routes, airports, airlines, aircraft data, and delays from 250+ airlines and 3,500+ airports worldwide. Built by Data Products LTD, the platform covers approximately 7,300 active flights at any given time.
+Aviation data REST API delivering comprehensive, real‑time flight information, schedules, routes, airport details, airline data, aircraft specifications, and delay notifications. The service aggregates data from over 250 airlines and more than 3,500 airports worldwide, providing coverage of roughly 7,300 active flights at any moment. Designed for developers, businesses, and aviation enthusiasts, Airlabs offers fast, reliable JSON, XML, and CSV responses via a simple API key, enabling seamless integration of live tracking, historical data, and analytics into applications and services.
 
 **Areas:** Aviation · Flights · Airlines · Airports · Flight Tracking · Flight Status · Real-Time Data
 
@@ -108,10 +108,21 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Airlabs Agentic Access](https://apis.io/agentic-access/airlabs/airlabs-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (17)
 
 The data models the API reads and writes.
 
+- [AirlinesResponse](https://apis.io/schemas/airlabs/airlabs-airlines-response/)
+- [AirportsResponse](https://apis.io/schemas/airlabs/airlabs-airports-response/)
+- [CitiesResponse](https://apis.io/schemas/airlabs/airlabs-cities-response/)
+- [DelaysResponse](https://apis.io/schemas/airlabs/airlabs-delays-response/)
+- [FleetsResponse](https://apis.io/schemas/airlabs/airlabs-fleets-response/)
+- [FlightResponse](https://apis.io/schemas/airlabs/airlabs-flight-response/)
+- [FlightsResponse](https://apis.io/schemas/airlabs/airlabs-flights-response/)
+- [NearbyResponse](https://apis.io/schemas/airlabs/airlabs-nearby-response/)
+- [RoutesResponse](https://apis.io/schemas/airlabs/airlabs-routes-response/)
+- [SchedulesResponse](https://apis.io/schemas/airlabs/airlabs-schedules-response/)
+- [SuggestEnvelope](https://apis.io/schemas/airlabs/airlabs-suggest-envelope/)
 - [Airline](https://apis.io/schemas/airlabs/airline/)
 - [Airport](https://apis.io/schemas/airlabs/airport/)
 - [FleetAircraft](https://apis.io/schemas/airlabs/fleet-aircraft/)
@@ -119,10 +130,11 @@ The data models the API reads and writes.
 - [Route](https://apis.io/schemas/airlabs/route/)
 - [Schedule](https://apis.io/schemas/airlabs/schedule/)
 
-#### JSON-LD (1)
+#### JSON-LD (2)
 
 Linked-data contexts for the provider's vocabulary.
 
+- [Airlabs Context](https://apis.io/jsonld/airlabs/airlabs-context/)
 - [context Context](https://apis.io/jsonld/airlabs/context/)
 
 #### Examples (5)
@@ -152,11 +164,27 @@ Postman and Open Collection request collections.
 - [AirLabs Aviation Data Airlines Schedules API](https://apis.io/collections/airlabs/open-airlabs-schedules-api/)
 - [AirLabs Aviation Data Airlines Suggest API](https://apis.io/collections/airlabs/open-airlabs-suggest-api/)
 
-#### Governance rules (1)
+#### Overlays (10)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Airlabs Airlines Api Certification Overlay](https://apis.io/overlays/airlabs/airlabs-airlines-api-certification-overlay/)
+- [Airlabs Airports Api Certification Overlay](https://apis.io/overlays/airlabs/airlabs-airports-api-certification-overlay/)
+- [Airlabs Alert Api Certification Overlay](https://apis.io/overlays/airlabs/airlabs-alert-api-certification-overlay/)
+- [Airlabs Cities Api Certification Overlay](https://apis.io/overlays/airlabs/airlabs-cities-api-certification-overlay/)
+- [Airlabs Delays Api Certification Overlay](https://apis.io/overlays/airlabs/airlabs-delays-api-certification-overlay/)
+- [Airlabs Fleets Api Certification Overlay](https://apis.io/overlays/airlabs/airlabs-fleets-api-certification-overlay/)
+- [Airlabs Flight Api Certification Overlay](https://apis.io/overlays/airlabs/airlabs-flight-api-certification-overlay/)
+- [Airlabs Flights Api Certification Overlay](https://apis.io/overlays/airlabs/airlabs-flights-api-certification-overlay/)
+- [Airlabs Routes Api Certification Overlay](https://apis.io/overlays/airlabs/airlabs-routes-api-certification-overlay/)
+- [Airlabs Schedules Api Certification Overlay](https://apis.io/overlays/airlabs/airlabs-schedules-api-certification-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Airlabs — jsonschema rules](https://apis.io/rules/airlabs/airlabs-jsonschema-spectral-rules/)
+- [Airlabs API Rules](https://apis.io/rules/airlabs/airlabs-rules/)
 
 #### Security (2)
 
@@ -190,12 +218,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.airlabs.co/)
 - [Documentation](https://airlabs.co/docs)
 - [Blog](https://www.airlabs.co/blog/)
-- [Terms of service](https://airlabs.co/terms)
+- [Terms of service](https://www.airlabs.co/terms-of-service)
 - [Privacy policy](https://airlabs.co/privacy-policy)
+- [GitHub](https://github.com/airlabs-co)
+- [Status](https://airlabs.statuspage.io/)
 
 ## API Evangelist rating
 
-**Kin Score 30.5** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 30.5** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -229,6 +259,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
 
 **Regulatory alignment 20.6** — Horizontal (data, software, accessibility, platform)
 
